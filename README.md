@@ -7,18 +7,19 @@
 
 This is Yuanyi Wang 😃 ! 
 
-I am from Beijing, China and am currently finishing a Master's degree in Computer Technology at the Beijing University of Posts and Telecommunications (BUPT)🏫. I have a strong passion for exploring and learning new things. In July, I will join Prof. Hongxia Yang's group at the Hong Kong Polytechnic University (PolyU) as a research assistant, and I will commence my journey as a PhD candidate in September.
+I got my Master's degree in Computer Technology at the Beijing University of Posts and Telecommunications (BUPT)🏫. I have a strong passion for exploring and learning new things. In July, I joined Prof. Hongxia Yang's group at the Hong Kong Polytechnic University (PolyU) as a research assistant, and I will commence my journey as a PhD candidate in September.
 
 [![Personal Homepage](https://img.shields.io/badge/Homepage-yellow)](https://wyy-code.github.io/)
 
+<!--
 ## 🌱 Things I am currently working on: 
 - Finish my Computer Technology Master Degree in BUPT 
-
+--->
 ## 💪 Research I am doing about:
 - Model Fusion & Distillation
-- Knowledge Graphs
 - Multi-modal learning
 - Large Language Model
+- Knowledge Graphs
 
 <!--
 #### 💻 Open source work stats: 
