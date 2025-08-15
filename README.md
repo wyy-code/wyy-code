@@ -7,7 +7,7 @@
 
 This is Yuanyi Wang 😃 ! 
 
-I got my Master's degree in Computer Technology at the Beijing University of Posts and Telecommunications (BUPT)🏫. I have a strong passion for exploring and learning new things. In July, I joined Prof. Hongxia Yang's group at the Hong Kong Polytechnic University (PolyU) as a research assistant, and I will commence my journey as a PhD candidate in September.
+I`m a PhD candidate in the Hong Kong Polytechnic University (PolyU), supervised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/). I got my Master's degree in Computer Technology at the Beijing University of Posts and Telecommunications (BUPT)🏫. I have a strong passion for exploring and learning new things.
 
 [![Personal Homepage](https://img.shields.io/badge/Homepage-yellow)](https://wyy-code.github.io/)
 
