@@ -16,10 +16,10 @@ I`m a PhD candidate in the Hong Kong Polytechnic University (PolyU), supervised 
 - Finish my Computer Technology Master Degree in BUPT 
 --->
 ## 💪 Research I am doing about:
-- Model Fusion & Distillation
+- Model Fusion
+- Large Language Model Distillation
+- Knowledge Graphs Representation && Entity Alignment
 - Multi-modal learning
-- Large Language Model
-- Knowledge Graphs
 
 <!--
 #### 💻 Open source work stats: 
