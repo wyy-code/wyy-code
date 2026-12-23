@@ -1,27 +1,18 @@
-# Hi there 👋 
+<h1 align="center">Yuanyi Wang</h1>
 
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wyy-code)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wangyuanyi713@gmail.com)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=zh-CN&user=kmbs6HIAAAAJ&view_op=list_works&gmla=ALUCkoXA3qPKuxNxMzk-9Wc2_0wMbR5escBa0qz0dwoX1Jywx3bvOZsGUvxI37j8s5s3yL8hVkm_y4nqPXorF1AZ5mOeVpoQjQK-Ksmz0Mg)
+<p align="center">
+  PhD student in Computer Science at <a href="https://www.polyu.edu.hk/comp/">The Hong Kong Polytechnic University</a><br>
+  Advised by <a href="https://www.polyu.edu.hk/comp/people/academic-staff/prof-yang-hongxia/">Prof. Hongxia Yang</a>
+</p>
 
+<p align="center">
+  <a href="https://wyy-code.github.io/"><strong>Homepage</strong></a>
+  &ensp;·&ensp;
+  <a href="https://scholar.google.com/citations?user=kmbs6HIAAAAJ"><strong>Google Scholar</strong></a>
+  &ensp;·&ensp;
+  <a href="mailto:wangyuanyi713@gmail.com"><strong>Email</strong></a>
+</p>
 
-This is Yuanyi Wang 😃 ! 
+I lead the **long-horizon post-training group** for coding agents at [InfiX-AI](https://infix.io/). We trained [InfiX-V1](https://wyy-code.github.io/#infix-v1) for repository-level software engineering.
 
-I`m a PhD candidate in the Hong Kong Polytechnic University (PolyU), supervised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/). I got my Master's degree in Computer Technology at the Beijing University of Posts and Telecommunications (BUPT)🏫. I have a strong passion for exploring and learning new things.
-
-[![Personal Homepage](https://img.shields.io/badge/Homepage-yellow)](https://wyy-code.github.io/)
-
-<!--
-## 🌱 Things I am currently working on: 
-- Finish my Computer Technology Master Degree in BUPT 
---->
-## 💪 Research I am doing about:
-- Model Fusion
-- Large Language Model Distillation
-- Knowledge Graphs Representation && Entity Alignment
-- Multi-modal learning
-
-<!--
-#### 💻 Open source work stats: 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=wyy-code)](https://github.com/anuraghazra/github-readme-stats)
---->
+**LLM post-training** · **Reinforcement learning** · **On-policy distillation**
